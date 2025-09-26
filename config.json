@@ -1,0 +1,14 @@
+{
+  "bot": {
+    "name": "Superteam Ireland Bot",
+    "check_interval_minutes": 5
+  },
+  "responses": {
+    "welcome": "Welcome to Superteam Ireland! 🇮🇪\nI'm here to help with events, bounties, and FAQs.",
+    "no_results": "I couldn't find an answer to that yet. Try asking about Superteam Ireland, BuildStation, Talent Hub Friday, how to join, or bounties."
+  },
+  "feeds": {
+    "bounties_url": "https://api.example.com/bounties",
+    "events_url": "https://api.example.com/events"
+  }
+}
